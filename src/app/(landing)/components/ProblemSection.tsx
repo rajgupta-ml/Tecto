@@ -43,11 +43,11 @@ const CardSpotlight = () => {
     return( 
         <svg className= "absolute bottom-0 right-0" width="584" height="517" viewBox="0 0 584 517" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g filter="url(#filter0_f_3_16)">
-<path d="M209.452 221.708C200.952 260.208 176.952 272.708 265.452 316.208H383.952C381.952 307.708 375.052 288.308 363.452 278.708C348.952 266.708 357.452 182.708 287.452 203.208C217.452 223.708 217.952 183.208 209.452 221.708Z" fill="#D9D9D9" fill-opacity="0.2"/>
+<path d="M209.452 221.708C200.952 260.208 176.952 272.708 265.452 316.208H383.952C381.952 307.708 375.052 288.308 363.452 278.708C348.952 266.708 357.452 182.708 287.452 203.208C217.452 223.708 217.952 183.208 209.452 221.708Z" fill="#D9D9D9" fillOpacity="0.2"/>
 </g>
 <defs>
-<filter id="filter0_f_3_16" x="0" y="0" width="583.952" height="516.208" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<filter id="filter0_f_3_16" x="0" y="0" width="583.952" height="516.208" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+<feFlood floodOpacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
 <feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_3_16"/>
 </filter>
