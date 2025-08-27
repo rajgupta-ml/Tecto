@@ -8,8 +8,12 @@ const Landing = () => {
   return (
     <main>
         <Spotlight></Spotlight>
-        <Hero></Hero>
-        <ProblemSection></ProblemSection>
+        <div className='flex flex-col gap-20'>
+          <Hero></Hero>
+          <ProblemSection></ProblemSection>
+
+
+        </div>
     </main>
   )
 }
