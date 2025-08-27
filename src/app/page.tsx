@@ -1,9 +1,9 @@
-import Spotlight from "@/components.tsx/common.tsx/Spotlight";
+import Landing from "./(landing)/Landing";
 
 export default function Home() {
   return (
     <div >
-        <Spotlight></Spotlight>
+        <Landing></Landing>
     </div>
   );
 }

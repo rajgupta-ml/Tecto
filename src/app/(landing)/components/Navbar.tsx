@@ -12,7 +12,6 @@ const Navbar = () => {
             <Link href={"/"}>Vision</Link>
             <Link href={"/"}>Solution</Link>
             <Link href={"/"}>Blog</Link>
-            <Link href={"/"}>Home</Link>
         </div>
 
 
