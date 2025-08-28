@@ -7,7 +7,7 @@ import React from 'react'
 const Navbar = () => {
   return (
     <Container>
-        <div className='flex items-center justify-between '>
+        <div className='flex items-center justify-between relative z-10 '>
             <LogoContainer></LogoContainer>
             <div className='flex gap-7'>
                 <Link href={"/"} className='text-primary '>Home</Link>

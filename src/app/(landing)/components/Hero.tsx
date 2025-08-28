@@ -8,7 +8,7 @@ const Hero = () => {
       initial={{ opacity: 0, y: 100 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: 'easeOut' }}
-      className='text-center flex items-center justify-center flex-col mt-30 gap-2'
+      className='text-center flex items-center justify-center flex-col mt-30 gap-2 relative z-10'
     >
       <motion.h1
         initial={{ x: -100, opacity: 0 }}
