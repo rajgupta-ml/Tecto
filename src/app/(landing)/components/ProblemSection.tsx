@@ -1,7 +1,7 @@
 import Container from '@/components/common/container'
 import { Clock, MessageCircleQuestion, Target } from 'lucide-react'
 import React from 'react'
-import { motion, AnimatePresence } from 'motion/react'
+import { motion } from 'motion/react'
 
 const cards = [
   {
@@ -63,7 +63,7 @@ const ProblemSection = () => {
             },
           }}
         >
-          {cards.map((card, idx) => (
+          {cards.map((card) => (
             <motion.div
               key={card.title}
               className="p-4 relative overflow-hidden flex flex-col gap-2 bg-card lg:p-10 md:p-6 shadow-[inset_0px_4px_0px_rgba(250,113,106,1)]"

@@ -16,7 +16,7 @@ function VisionHeroSection() {
                     transparency, and responsible innovation.
                   </p>
                   <p>
-                    Through comprehensive governance frameworks and cutting-edge technology, we're building the foundation
+                    Through comprehensive governance frameworks and cutting-edge technology, we&apos;re building the foundation
                     for AI systems that enhance human potential while maintaining ethical standards and regulatory
                     compliance.
                   </p>

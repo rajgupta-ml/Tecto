@@ -1,5 +1,4 @@
 "use client"
-import Spotlight from "@/components/common/Spotlight";
 import Footer from "../(landing)/components/FooterSection";
 import Navbar from "../(landing)/components/Navbar";
 import TeamSection from "./components/team-section";

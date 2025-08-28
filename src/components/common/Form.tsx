@@ -46,6 +46,7 @@ const Form: React.FC<FormModalProps> = ({ open, onClose }) => {
       console.log('Form submitted', data)
       onClose()
     } catch (err) {
+      console.error(err)
       setError('Something went wrong. Please try again.')
     } finally {
       setSubmitting(false)

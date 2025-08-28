@@ -28,7 +28,7 @@ const TrustSection = () => {
             Trust, Verify, and Scale AI with Confidence
           </h1>
           <p className="mt-2 tracking-[1px] font-light text-secondary md:w-1/2 w-full">
-            Built by enterprise teams solving for enterprise buyers. We know the challenges of AI adoption at scale because we've lived them.
+            Built by enterprise teams solving for enterprise buyers. We know the challenges of AI adoption at scale because we&apos;ve lived them.
           </p>
         </div>
 

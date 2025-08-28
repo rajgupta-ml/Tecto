@@ -38,7 +38,7 @@ const SolutionSection = () => {
         }, TypewriterData[currentIndex].desc.length * 60);
 
         return () => clearInterval(intervalId);
-    }, []);
+    });
 
     return (
         <div className='bg-card'>

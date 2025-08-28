@@ -48,7 +48,7 @@ function useCountUp(target: number, inView: boolean, duration = 1200) {
       setCount(0)
       return
     }
-    let start = 0
+    const start = 0
     let startTime: number | null = null
     function animateCountUp(ts: number) {
       if (!startTime) startTime = ts
