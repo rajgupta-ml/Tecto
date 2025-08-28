@@ -27,7 +27,7 @@ const TrustSection = () => {
           <h1 className="lg:text-4xl md:w-1/3 w-full tracking-[-1px] md:text-2xl">
             Trust, Verify, and Scale AI with Confidence
           </h1>
-          <p className="mt-2 tracking-[1px] font-light text-secondary md:w-3/4 w-full">
+          <p className="mt-2 tracking-[1px] font-light text-secondary md:w-1/2 w-full">
             Built by enterprise teams solving for enterprise buyers. We know the challenges of AI adoption at scale because we've lived them.
           </p>
         </div>

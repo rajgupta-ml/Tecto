@@ -46,7 +46,7 @@ const SolutionSection = () => {
                 <section id = "solution" className='flex flex-col gap-10 py-10'>
                     <div className=''>
                         <span className='text-text-muted'>The Solution</span>
-                        <h1 className=' text-2xl lg:text-4xl lg:w-[20%] tracking-[-1px] md:text-2xl md:w-[40%]'>Confident AI Adoption From Start to Scale</h1>
+                        <h1 className=' text-2xl tracking-[-1px]  md:w-[20%]'>Confident AI Adoption From Start to Scale</h1>
                         <p className='text-xs mt-2 tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[90%]'>
                             Tired of long onboarding cycles? Companies using our platform ship AI tools 10x faster with complete confidence in security and compliance.
                         </p>

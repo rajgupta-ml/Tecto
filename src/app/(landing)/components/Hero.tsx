@@ -1,8 +1,13 @@
+"use client"
 import { Play } from 'lucide-react'
 import { motion } from 'motion/react'
+import { useRouter } from 'next/navigation'
 import React from 'react'
 
 const Hero = () => {
+
+  const router = useRouter();
+ 
   return (
     <motion.div
       initial={{ opacity: 0, y: 100 }}
@@ -36,8 +41,10 @@ const Hero = () => {
         <button className='cta |  bg-primary  px-4 rounded-lg text-black text-md cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] p-2'>
           Get Started
         </button>
-        <button className='cta |  flex gap-2 px-4 items-center justify-center bg-muted rounded-lg text-white text-md cursor-pointer  p-2'>
-          <Play size={16}></Play>Get Started
+        <button 
+        onClick={() => router.push("/vision")}
+        className='cta |  flex gap-2 px-4 items-center justify-center bg-muted rounded-lg text-white text-md cursor-pointer  p-2'>
+          <Play size={16}></Play>Why Tecto
         </button>
       </motion.div>
     </motion.div>

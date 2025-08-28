@@ -41,7 +41,7 @@ const ProblemSection = () => {
           transition={{ duration: 0.7, delay: 0.1, ease: 'easeOut' }}
         >
           <span className="text-text-muted">The Problem</span>
-          <h1 className="lg:text-2xl lg:w-[20%] lg:tracking-[-1px] md:w-[40%] text-2xl">
+          <h1 className=" lg:w-[20%] lg:tracking-[-1px] md:w-[40%] text-2xl">
             The Hidden Challenges of AI Adoption
           </h1>
           <p className="lg:mt-2 lg:tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[80%] text-xs">

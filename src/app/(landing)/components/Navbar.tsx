@@ -123,7 +123,7 @@ const Navbar = () => {
             </div>
 
             {/* CTA (desktop) */}
-            <div className='cta | bg-primary rounded-xl text-black text-sm cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] hidden md:block'>
+            <div className='cta | bg-primary rounded-lg text-black text-sm cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] hidden md:block'>
                 <button className='p-2 flex items-center gap-2 cursor-pointer'>Early Access <MoveRightIcon size={12}></MoveRightIcon></button>
             </div>
 
