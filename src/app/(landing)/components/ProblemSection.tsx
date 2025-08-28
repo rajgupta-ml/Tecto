@@ -5,19 +5,19 @@ import { motion, AnimatePresence } from 'motion/react'
 
 const cards = [
   {
-    icon: <Clock size={24} />,
+    icon: <Clock size={24} className='md:hidden lg:block'/>,
     title: 'Stuck in Approval Limbo',
     description:
       'Vendor risk, infosec, GRC, and legal reviews drag on for months—by the time tools are approved, they’re often outdated',
   },
   {
-    icon: <MessageCircleQuestion size={24} />,
+    icon: <MessageCircleQuestion size={24} className='md:hidden lg:block'/>,
     title: 'AI That Won’t Sit Still',
     description:
       'Unlike static SaaS, agentic AI evolves daily—new models, shifting behaviors, even drifting toward shortcuts. Hard to govern, harder to trust.',
   },
   {
-    icon: <Target size={24} />,
+    icon: <Target size={24} className='md:hidden lg:block'/>,
     title: 'Benchmarks Miss the Real Risks',
     description:
       'Traditional scores don’t reflect how AI behaves in the wild. Small errors snowball, and copilots can optimize for speed over compliance.',
@@ -41,10 +41,10 @@ const ProblemSection = () => {
           transition={{ duration: 0.7, delay: 0.1, ease: 'easeOut' }}
         >
           <span className="text-text-muted">The Problem</span>
-          <h1 className="text-2xl w-[20%] tracking-[-1px]">
+          <h1 className="lg:text-2xl lg:w-[20%] lg:tracking-[-1px] md:w-[40%] md:text-2xl">
             The Hidden Challenges of AI Adoption
           </h1>
-          <p className="mt-2 tracking-[1px] font-light text-secondary w-[38%]">
+          <p className="lg:mt-2 lg:tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[80%] ">
             AI tools promise massive efficiency gains, but bringing them into the enterprise isn’t as simple as flipping a switch. From slow approvals to shifting behaviors, here are the pitfalls most companies face.
           </p>
         </motion.div>
@@ -66,7 +66,7 @@ const ProblemSection = () => {
           {cards.map((card, idx) => (
             <motion.div
               key={card.title}
-              className="relative overflow-hidden flex flex-col gap-2 bg-card p-10 shadow-[inset_0px_4px_0px_rgba(250,113,106,1)]"
+              className="relative overflow-hidden flex flex-col gap-2 bg-card lg:p-10 md:p-6 shadow-[inset_0px_4px_0px_rgba(250,113,106,1)]"
               initial={{ opacity: 0, y: 40, scale: 0.97 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, amount: 0.2 }}
@@ -75,7 +75,7 @@ const ProblemSection = () => {
                 ease: 'easeOut',
               }}
             >
-              <h1 className="flex text-xl gap-2 items-center ">
+              <h1 className="flex lg:text-xl gap-2 lg:items-center md:items-start md:text-sm ">
                 {card.icon}
                 {card.title}
               </h1>

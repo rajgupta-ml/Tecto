@@ -15,7 +15,7 @@ export default Spotlight
 
 
 const SpotlightLeft = () => {
-    return <svg className = "absolute top-0 left-0 -z-1" width="1105" height="1126" viewBox="0 0 1105 1126" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return <svg className = "absolute top-0 left-0 -z-1 " viewBox="0 0 1105 1126" fill="none" xmlns="http://www.w3.org/2000/svg">
     <g filter="url(#filter0_f_2_9)">
         <path d="M3 581.5V3C127.5 72.1667 385.4 260.9 421 462.5C465.5 714.5 840.5 255.008 652 581.5C501.2 842.693 156.5 690.331 3 581.5Z" fill="#D9D9D9" fillOpacity="0.1"/>
     </g>

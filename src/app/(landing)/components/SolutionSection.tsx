@@ -47,8 +47,8 @@ const SolutionSection = () => {
                 <section className='flex flex-col gap-10 py-10'>
                     <div className=''>
                         <span className='text-text-muted'>The Solution</span>
-                        <h1 className='text-4xl w-[20%] tracking-[-1px]'>Confident AI Adoption From Start to Scale</h1>
-                        <p className='mt-2 tracking-[1px] font-light text-secondary w-[38%]'>
+                        <h1 className='lg:text-4xl lg:w-[20%] tracking-[-1px] md:text-2xl md:w-[40%]'>Confident AI Adoption From Start to Scale</h1>
+                        <p className='mt-2 tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[90%]'>
                             Tired of long onboarding cycles? Companies using our platform ship AI tools 10x faster with complete confidence in security and compliance.
                         </p>
                     </div>
@@ -101,6 +101,6 @@ const Typewriter = ({ text }: { text: string }) => {
     }, [text]);
 
     return (
-        <span className='w-[80%] text-4xl'>{displayed}</span>
+        <span className='lg:w-[80%] lg:text-4xl md:text-2xl'>{displayed}</span>
     );
 };
