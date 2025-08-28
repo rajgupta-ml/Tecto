@@ -8,7 +8,7 @@ import StatsSection from './components/Stats-section'
 import TrustSection from './components/TrustSection'
 import Footer from './components/FooterSection'
 import {motion} from 'motion/react'
-import Spotlight from '@/components/common.tsx/Spotlight'
+import Spotlight from '@/components/common/Spotlight'
 const Landing = () => {
   return (
     <div>

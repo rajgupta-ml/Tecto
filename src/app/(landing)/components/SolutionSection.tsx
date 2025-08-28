@@ -1,5 +1,5 @@
 "use client"
-import Container from '@/components/common.tsx/container';
+import Container from '@/components/common/container';
 import React, { useEffect, useRef, useState } from 'react'
 
 const TypewriterData = [

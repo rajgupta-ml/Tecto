@@ -1,37 +1,38 @@
 'use client'
 
-import Container from '@/components/common.tsx/container'
+import Container from '@/components/common/container'
 import { MoveRightIcon } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { usePathname, useRouter } from 'next/navigation'
+import { usePathname } from 'next/navigation'
 import React from 'react'
+import { useFormModal } from '@/context/FormProvider'
 
 
 const navigation = [
     {
-        title : "Home",
-        href : "/"
+        title : 'Home',
+        href : '/'
     },
     {
-        title : "Vision",
-        href : "/vision"
+        title : 'Vision',
+        href : '/vision'
     },
     {
-        title : "Solution",
-        href : "/#solution"
+        title : 'Solution',
+        href : '/#solution'
     },
     // {
-    //     title : "Blog",
-    //     href : "/blog"
+    //     title : 'Blog',
+    //     href : '/blog'
     // }
 ]
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = React.useState(false)
   const path = usePathname();
-  const router = useRouter();
   const [activeSectionId, setActiveSectionId] = React.useState<string>('')
+  const { openForm } = useFormModal()
 
   // Observe sections to highlight active in-page link on home
   React.useEffect(() => {
@@ -55,7 +56,6 @@ const Navbar = () => {
       if (visible[0]?.target?.id) {
         setActiveSectionId(visible[0].target.id)
       } else if (window.scrollY < (elements[0]?.offsetTop ?? 0) - 10) {
-        // Near top before first section
         setActiveSectionId('')
       }
     }, {
@@ -88,7 +88,6 @@ const Navbar = () => {
     }
   }
 
-  // Determine if any in-page section is active on home
   const hasActiveSection = path === '/' && navigation.some(item => item.href.startsWith('/#') && activeSectionId === item.href.split('#')[1])
 
   return (
@@ -124,7 +123,7 @@ const Navbar = () => {
 
             {/* CTA (desktop) */}
             <div className='cta | bg-primary rounded-lg text-black text-sm cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] hidden md:block'>
-                <button className='p-2 flex items-center gap-2 cursor-pointer'>Early Access <MoveRightIcon size={12}></MoveRightIcon></button>
+                <button className='p-2 flex items-center gap-2 cursor-pointer' onClick={openForm}>Early Access <MoveRightIcon size={12}></MoveRightIcon></button>
             </div>
 
             {/* Mobile hamburger */}
@@ -170,7 +169,7 @@ const Navbar = () => {
                 )
                 })}
             <div className='cta | bg-primary rounded-xl text-black text-sm cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)]'>
-              <button className='w-full p-2 flex items-center justify-center gap-2 cursor-pointer'>Early Access <MoveRightIcon size={12}></MoveRightIcon></button>
+              <button className='w-full p-2 flex items-center justify-center gap-2 cursor-pointer' onClick={() => { openForm(); setIsOpen(false); }}>Early Access <MoveRightIcon size={12}></MoveRightIcon></button>
             </div>
           </div>
         </div>

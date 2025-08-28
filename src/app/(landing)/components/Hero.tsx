@@ -3,10 +3,12 @@ import { Play } from 'lucide-react'
 import { motion } from 'motion/react'
 import { useRouter } from 'next/navigation'
 import React from 'react'
+import { useFormModal } from '@/context/FormProvider'
 
 const Hero = () => {
 
   const router = useRouter();
+  const { openForm } = useFormModal();
  
   return (
     <motion.div
@@ -38,7 +40,7 @@ const Hero = () => {
         transition={{ duration: 0.7, delay: 0.6, ease: 'easeOut' }}
         className='flex gap-2 mt-2'
       >
-        <button className='cta |  bg-primary  px-4 rounded-lg text-black text-md cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] p-2'>
+        <button className='cta |  bg-primary  px-4 rounded-lg text-black text-md cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] p-2' onClick={openForm}>
           Get Started
         </button>
         <button 

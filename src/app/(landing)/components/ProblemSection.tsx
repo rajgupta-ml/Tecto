@@ -1,4 +1,4 @@
-import Container from '@/components/common.tsx/container'
+import Container from '@/components/common/container'
 import { Clock, MessageCircleQuestion, Target } from 'lucide-react'
 import React from 'react'
 import { motion, AnimatePresence } from 'motion/react'
