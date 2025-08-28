@@ -1,22 +1,44 @@
+"use client"
 import React from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import Spotlight from '@/components/common.tsx/Spotlight'
 import ProblemSection from './components/ProblemSection'
 import SolutionSection from './components/SolutionSection'
-
+import StatsSection from './components/Stats-section'
+import TrustSection from './components/TrustSection'
+import Footer from './components/FooterSection'
+import {motion} from 'motion/react'
+import Spotlight from '@/components/common.tsx/Spotlight'
 const Landing = () => {
   return (
-    <main>
-        <Spotlight></Spotlight>
-        <div className='flex flex-col gap-20'>
+    <div>
+        <motion.div
+          initial = {{
+            opacity : 0,
+          }}
+          animate = {{
+            opacity : 1,
+          }}
+          transition={{
+            duration : 1
+          }}
+        >
+          <Spotlight></Spotlight>
+          <Spotlight></Spotlight>
+
+
+        </motion.div>
+          <main className=''>
+          <Navbar></Navbar>
           <Hero></Hero>
           <ProblemSection></ProblemSection>
           <SolutionSection></SolutionSection>
-
-        </div>
-    </main>
+          <StatsSection></StatsSection>
+          <TrustSection></TrustSection>
+        </main>
+      {/* </Container> */}
+        <Footer></Footer>
+    </div>
   )
 }
-
 export default Landing

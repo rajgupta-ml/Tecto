@@ -1,4 +1,6 @@
 "use client"
+import Container from '@/components/common.tsx/container';
+import Spotlight from '@/components/common.tsx/Spotlight';
 import React, { useEffect, useRef, useState } from 'react'
 
 const TypewriterData = [
@@ -40,32 +42,37 @@ const SolutionSection = () => {
     }, []);
 
     return (
-        <section className='flex flex-col gap-10 '>
-            <div>
-                <span className='text-text-muted'>The Solution</span>
-                <h1 className='text-2xl w-[20%] tracking-[-1px]'>Confident AI Adoption From Start to Scale</h1>
-                <p className='mt-2 tracking-[1px] font-light text-secondary w-[38%]'>
-                    Tired of long onboarding cycles? Companies using our platform ship AI tools 10x faster with complete confidence in security and compliance.
-                </p>
-            </div>
-            <div className='flex gap-10 '>
-                <div className='w-2/3 bg-card flex items-center justify-center'>
-                    <Typewriter text={TypewriterData[currentIndex].desc} />
-                </div>
-                <div className='Stages flex flex-col gap-2 text-xl divide-y divide-neutral-700'>
-                    {TypewriterData.map((data, index) => (
-                        <span
-                            className={`py-2 cursor-pointer ${index === currentIndex ? 'text-primary font-semibold' : 'text-secondary'}`}
-                            key={index}
-                            onClick={() => setCurrentIndex(index)}
-                        >
-                            
-                            {data.step}
-                        </span>
-                    ))}
-                </div>
-            </div>
-        </section>
+        <div className='bg-card'>
+            <Container>
+                <section className='flex flex-col gap-10 py-10'>
+                    <div className=''>
+                        <span className='text-text-muted'>The Solution</span>
+                        <h1 className='text-4xl w-[20%] tracking-[-1px]'>Confident AI Adoption From Start to Scale</h1>
+                        <p className='mt-2 tracking-[1px] font-light text-secondary w-[38%]'>
+                            Tired of long onboarding cycles? Companies using our platform ship AI tools 10x faster with complete confidence in security and compliance.
+                        </p>
+                    </div>
+                    <div className='flex gap-10 '>
+                        <div className='w-2/3  bg-muted/20 flex items-center justify-center'>
+                            <Typewriter text={TypewriterData[currentIndex].desc} />
+                        </div>
+                        <div className='Stages flex flex-col gap-2 text-xl divide-y divide-neutral-700'>
+                            {TypewriterData.map((data, index) => (
+                                <span
+                                    className={`py-2 cursor-pointer ${index === currentIndex ? 'text-primary font-semibold' : 'text-secondary'}`}
+                                    key={index}
+                                    onClick={() => setCurrentIndex(index)}
+                                >
+                                    
+                                    {data.step}
+                                </span>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            </Container>
+
+        </div>
     );
 };
 
