@@ -8,13 +8,13 @@ const Hero = () => {
       initial={{ opacity: 0, y: 100 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: 'easeOut' }}
-      className='text-center flex items-center justify-center flex-col mt-30 gap-2 relative z-10'
+      className='text-center flex items-center justify-center flex-col lg:mt-30 gap-2 sm:mt-2 relative z-10'
     >
       <motion.h1
         initial={{ x: -100, opacity: 0 }}
         animate={{ x: 0, opacity: 1 }}
         transition={{ duration: 0.7, delay: 0.2, ease: 'easeOut' }}
-        className='lg:text-6xl lg:tracking-[-2px] lg:w-1/2 lg:leading-[62px] md:text-3xl md:leading-[40px] md:w-[60%]'
+        className='text-2xl lg:text-6xl lg:tracking-[-2px] lg:w-1/2 lg:leading-[62px] md:text-3xl md:leading-[40px] md:w-[60%]'
       >
         Governance for Agentic AI Tools. Explore. Vet. Monitor.
       </motion.h1>
@@ -22,7 +22,7 @@ const Hero = () => {
         initial={{ y: 40, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.7, delay: 0.4, ease: 'easeOut' }}
-        className='lg:w-[55%] lg:tracking-[1px] lg:leading-6 text-secondary md:w-[80%]'
+        className='lg:w-[55%] lg:tracking-[1px] lg:leading-6 text-secondary md:w-[80%] text-xs md:text-lg'
       >
         We help your company identify roles that can be filled by agentic AI  tools, onboard them quickly, monitor their performance and behavior, and ensure they stay compliant and aligned with policies. Tecto is building the HR system for managing your AI “employees”.
       </motion.p>

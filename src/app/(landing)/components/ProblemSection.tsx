@@ -28,7 +28,7 @@ const ProblemSection = () => {
   return (
     <Container>
       <motion.div
-        className="flex flex-col gap-10 mt-10 mb-30"
+        className="flex flex-col gap-10 mt-10 mb:mb-30 mb-10"
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
@@ -41,16 +41,16 @@ const ProblemSection = () => {
           transition={{ duration: 0.7, delay: 0.1, ease: 'easeOut' }}
         >
           <span className="text-text-muted">The Problem</span>
-          <h1 className="lg:text-2xl lg:w-[20%] lg:tracking-[-1px] md:w-[40%] md:text-2xl">
+          <h1 className="lg:text-2xl lg:w-[20%] lg:tracking-[-1px] md:w-[40%] text-2xl">
             The Hidden Challenges of AI Adoption
           </h1>
-          <p className="lg:mt-2 lg:tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[80%] ">
+          <p className="lg:mt-2 lg:tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[80%] text-xs">
             AI tools promise massive efficiency gains, but bringing them into the enterprise isn’t as simple as flipping a switch. From slow approvals to shifting behaviors, here are the pitfalls most companies face.
           </p>
         </motion.div>
 
         <motion.div
-          className="flex gap-10"
+          className="grid gap-4 md:grid-cols-3"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
@@ -66,7 +66,7 @@ const ProblemSection = () => {
           {cards.map((card, idx) => (
             <motion.div
               key={card.title}
-              className="relative overflow-hidden flex flex-col gap-2 bg-card lg:p-10 md:p-6 shadow-[inset_0px_4px_0px_rgba(250,113,106,1)]"
+              className="p-4 relative overflow-hidden flex flex-col gap-2 bg-card lg:p-10 md:p-6 shadow-[inset_0px_4px_0px_rgba(250,113,106,1)]"
               initial={{ opacity: 0, y: 40, scale: 0.97 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true, amount: 0.2 }}

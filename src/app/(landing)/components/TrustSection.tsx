@@ -41,7 +41,7 @@ const TrustSection = () => {
                     <Image src={data.logo} width={20} height={20} alt={data.title}></Image>
                     <h1 className="text-xl tracking-[-1px]">{data.title}</h1>
                   </div>
-                  <p className="px-7 text-xs text-secondary text-light w-1/2">{data.desc}</p>
+                  <p className="px-7 text-xs text-secondary text-light w-full md:w-1/2">{data.desc}</p>
                 </div>
               )
             })}
@@ -49,10 +49,10 @@ const TrustSection = () => {
 
           <div className="TrustSection | bg-card flex-1 flex items-center justify-center flex-col text-center p-4 gap-2">
             <Image src={"/Security.png"} width={40} height={40} alt="Security"></Image>
-            <h1 className="text-4xl w-1/2 tracking-[-2px]">
+            <h1 className="text-xl w-full tracking-[-1px] md:text-4xl md:w-1/2 md:tracking-[-1px]">
               Ready to Transform Your AI Strategy?
             </h1>
-            <p className="text-secondary tracking-[-1px] w-2/5">
+            <p className="text-secondary tracking-[-1px] w-full md:w-2/5">
               Join the waitlist and be among the first to experience the future of AI governance.
             </p>
             <button className="cta | bg-primary px-4 rounded-lg text-black text-md cursor-pointer shadow-[inset_0px_-4px_4px_rgba(0,0,0,0.25),0px_10px_10px_rgba(16,16,16,1)] p-2">

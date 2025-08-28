@@ -47,13 +47,13 @@ const SolutionSection = () => {
                 <section className='flex flex-col gap-10 py-10'>
                     <div className=''>
                         <span className='text-text-muted'>The Solution</span>
-                        <h1 className='lg:text-4xl lg:w-[20%] tracking-[-1px] md:text-2xl md:w-[40%]'>Confident AI Adoption From Start to Scale</h1>
-                        <p className='mt-2 tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[90%]'>
+                        <h1 className=' text-2xl lg:text-4xl lg:w-[20%] tracking-[-1px] md:text-2xl md:w-[40%]'>Confident AI Adoption From Start to Scale</h1>
+                        <p className='text-xs mt-2 tracking-[1px] font-light text-secondary lg:w-[38%] md:w-[90%]'>
                             Tired of long onboarding cycles? Companies using our platform ship AI tools 10x faster with complete confidence in security and compliance.
                         </p>
                     </div>
-                    <div className='flex gap-10 '>
-                        <div className='w-2/3  bg-muted/20 flex items-center justify-center'>
+                    <div className='grid md:grid-cols-2 gap-10 '>
+                        <div className='w-full md:2/3 bg-muted/20 flex items-center justify-center'>
                             <Typewriter text={TypewriterData[currentIndex].desc} />
                         </div>
                         <div className='Stages flex flex-col gap-2 text-xl divide-y divide-neutral-700'>

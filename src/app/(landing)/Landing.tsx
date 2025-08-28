@@ -13,7 +13,6 @@ const Landing = () => {
   return (
     <div>
         <motion.div
-        className='max-w-dvw'
           initial = {{
             opacity : 0,
           }}
@@ -29,7 +28,7 @@ const Landing = () => {
 
 
         </motion.div>
-          <main className=' max-w-dvw overflow-x-hidden '>
+          <main className=' '>
           <Navbar></Navbar>
           <Hero></Hero>
           <ProblemSection></ProblemSection>
