@@ -1,6 +1,5 @@
 "use client"
 import Container from '@/components/common.tsx/container';
-import Spotlight from '@/components/common.tsx/Spotlight';
 import React, { useEffect, useRef, useState } from 'react'
 
 const TypewriterData = [
@@ -44,7 +43,7 @@ const SolutionSection = () => {
     return (
         <div className='bg-card'>
             <Container>
-                <section className='flex flex-col gap-10 py-10'>
+                <section id = "solution" className='flex flex-col gap-10 py-10'>
                     <div className=''>
                         <span className='text-text-muted'>The Solution</span>
                         <h1 className=' text-2xl lg:text-4xl lg:w-[20%] tracking-[-1px] md:text-2xl md:w-[40%]'>Confident AI Adoption From Start to Scale</h1>
