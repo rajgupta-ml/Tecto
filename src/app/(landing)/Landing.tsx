@@ -24,7 +24,7 @@ const Landing = () => {
           }}
         >
           <Spotlight></Spotlight>
-          <Spotlight></Spotlight>
+          {/* <Spotlight></Spotlight> */}
 
 
         </motion.div>
