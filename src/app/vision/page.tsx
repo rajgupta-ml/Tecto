@@ -25,20 +25,7 @@ export default function VisionPage() {
         }}
 
     className="min-h-screen bg-background">
-        <motion.div
-          initial = {{
-            opacity : 0,
-          }}
-          animate = {{
-            opacity : 1,
-          }}
-          transition={{
-            duration : 1
-          }}
-        >
-        
-        <Spotlight></Spotlight>
-          </motion.div>
+       
       <Navbar />
       <main>
         <VisionHeroSection />
